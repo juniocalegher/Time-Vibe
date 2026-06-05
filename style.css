@@ -1,0 +1,44 @@
+body { /* Corpo da página */
+    background: linear-gradient(to bottom,rgb(110, 18, 208), rgb(31, 1, 71), rgb(19, 0, 46)); /* Degradê de fundo */
+    display: flex; /* Centraliza a caixa de conteudo */
+    flex-direction: column; /* faz o efeito de degrade funcionar */
+    min-height: 100vh; /* Faz a caixa de conteudo ocupar toda a altura da tela */
+    font: normal 28px Arial; /* Define a fonte do texto */
+}
+header { /* Cabeçalho */
+    color: white; /* cor do texto */
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3); /* Sombra no texto para melhor legibilidade */
+    text-align: center; /* Centraliza o texto */
+    margin-top: 60px; /* Margem superior para afastar o texto do topo da página */
+}
+section { /* Conteúdo */
+    color: black; /* cor do texto */
+    background: rgb(255, 255, 255, 0.7); /* Fundo branco com opacidade */
+    border-radius: 20px; /* Bordas arredondadas */
+    padding: 20px; /* Espaçamento interno */
+    margin: auto; /* Centraliza a caixa de conteúdo horizontalmente */
+    box-shadow: 5px 5px 10px rgba(232, 211, 255, 0.6); /* efeito de sombra na caixa */
+    width: 600px;
+    text-align: center; /* Centraliza o texto dentro da caixa */
+    
+
+}
+footer { /* Rodapé */
+    color: white; /* cor do texto */
+    text-align: center; /* Centraliza o texto */
+    font-style: italic; /* Define o estilo da fonte como itálico */
+    margin: 30px auto 10px auto; /* Margem ao redor do rodapé */
+
+}
+#imagem { /* Elemento de imagem */
+    display: block; 
+    margin: 20px auto; 
+    /* Centraliza a imagem */
+}
+#copy {
+    color: white;
+    text-decoration: none; /* Remove a sublinhado do link */
+}
+#copy:hover {
+    color: gray; /* Cor do link quando o mouse estiver sobre ele */
+}
